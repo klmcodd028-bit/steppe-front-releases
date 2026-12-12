@@ -1,7 +1,7 @@
 {
-  "version": "0.7.11",
-  "build": 11,
+  "version": "0.8.12",
+  "build": 12,
   "apk_url": "https://github.com/klmcodd028-bit/steppe-front-releases/releases/latest/download/steppe-front.apk",
   "dev_apk_url": "https://github.com/klmcodd028-bit/steppe-front-releases/releases/latest/download/steppe-front-dev.apk",
-  "notes": "v0.7: графический реворк PBR (splatmap-террейн, normal maps, живая река, лиственные леса, советские дома, огненные взрывы, следы гусениц, новый HUD)"
+  "notes": "v0.8: 10 реальных 3D-моделей GLB (Т-72, БМП-2М, БМП-3, Мста-С, Хоста, Урал-4320, Ми-35М, Ка-52, Су-25, солдаты — оптимизированы под 60 FPS)"
 }
