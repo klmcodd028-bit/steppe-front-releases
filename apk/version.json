@@ -1,0 +1,6 @@
+{
+  "version": "0.3.5",
+  "build": 5,
+  "apk_url": "https://github.com/klmcodd028-bit/steppe-front-releases/releases/latest/download/steppe-front.apk",
+  "notes": "3D WARNO v0.3: фикс генерации version.json в контейнере"
+}
