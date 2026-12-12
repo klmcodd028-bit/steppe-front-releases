@@ -5,6 +5,7 @@ on:
     paths:
       - 'apk/version.json'
       - 'apk/steppe-front.apk'
+      - 'apk/steppe-front-dev.apk'
   workflow_dispatch:
 
 permissions:
@@ -29,9 +30,13 @@ jobs:
           body: |
             ${{ env.NOTES }}
 
-            Прямая ссылка на скачивание APK:
+            **Для игроков (без редактора):**
             https://github.com/klmcodd028-bit/steppe-front-releases/releases/latest/download/steppe-front.apk
+
+            **Для разработчика (с Dev-редактором):**
+            https://github.com/klmcodd028-bit/steppe-front-releases/releases/latest/download/steppe-front-dev.apk
           files: |
             apk/steppe-front.apk
+            apk/steppe-front-dev.apk
             apk/version.json
           make_latest: true

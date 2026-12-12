@@ -1,6 +1,7 @@
 {
-  "version": "0.4.8",
-  "build": 8,
+  "version": "0.5.9",
+  "build": 9,
   "apk_url": "https://github.com/klmcodd028-bit/steppe-front-releases/releases/latest/download/steppe-front.apk",
-  "notes": "Фикс таймаута и standalone-теста в CI"
+  "dev_apk_url": "https://github.com/klmcodd028-bit/steppe-front-releases/releases/latest/download/steppe-front-dev.apk",
+  "notes": "WARNO v0.5: 6 больших карт (960x640м) с биомами и полями, реалистичный темп, камуфляжные 3D-модели + .glb, 3D-Арсенал 360°, автоцена за количество/снаряжение и сборка Player + Dev APK"
 }
