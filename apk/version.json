@@ -1,7 +1,7 @@
 {
-  "version": "0.5.9",
-  "build": 9,
+  "version": "0.6.10",
+  "build": 10,
   "apk_url": "https://github.com/klmcodd028-bit/steppe-front-releases/releases/latest/download/steppe-front.apk",
   "dev_apk_url": "https://github.com/klmcodd028-bit/steppe-front-releases/releases/latest/download/steppe-front-dev.apk",
-  "notes": "WARNO v0.5: 6 больших карт (960x640м) с биомами и полями, реалистичный темп, камуфляжные 3D-модели + .glb, 3D-Арсенал 360°, автоцена за количество/снаряжение и сборка Player + Dev APK"
+  "notes": "v0.6: видео-HUD WARNO (список отрядов, штабы, группы А-Д, посадка/высадка в БТР, зоны, АГС-17, развёртываемая миникарта)"
 }
