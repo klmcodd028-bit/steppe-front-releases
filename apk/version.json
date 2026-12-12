@@ -1,6 +1,6 @@
 {
-  "version": "0.4.6",
-  "build": 6,
+  "version": "0.4.8",
+  "build": 8,
   "apk_url": "https://github.com/klmcodd028-bit/steppe-front-releases/releases/latest/download/steppe-front.apk",
-  "notes": "MVP по ТЗ v0.4: полный цикл меню, Конструктор дивизий (1000 pts), 4 карты, фаза развёртывания, офф-мап поддержка, 13+13 юнитов, коллекция/апгрейды, настройки и автотесты"
+  "notes": "Фикс таймаута и standalone-теста в CI"
 }
