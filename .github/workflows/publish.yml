@@ -1,0 +1,37 @@
+name: Publish Public APK Release
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'apk/version.json'
+      - 'apk/steppe-front.apk'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read version metadata
+        run: |
+          VER=$(python3 -c 'import json; print(json.load(open("apk/version.json"))["version"])')
+          NOTES=$(python3 -c 'import json; print(json.load(open("apk/version.json")).get("notes", ""))')
+          echo "VER=$VER" >> "$GITHUB_ENV"
+          echo "NOTES=$NOTES" >> "$GITHUB_ENV"
+      - name: Publish Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ env.VER }}
+          name: Степной фронт v${{ env.VER }}
+          body: |
+            ${{ env.NOTES }}
+
+            Прямая ссылка на скачивание APK:
+            https://github.com/klmcodd028-bit/steppe-front-releases/releases/latest/download/steppe-front.apk
+          files: |
+            apk/steppe-front.apk
+            apk/version.json
+          make_latest: true
